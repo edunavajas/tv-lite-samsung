@@ -1,0 +1,10 @@
+dist/
+signed/
+.token
+*.p12
+*.pwd
+venv/
+__pycache__/
+.DS_Store
+test/shots/
+backup/

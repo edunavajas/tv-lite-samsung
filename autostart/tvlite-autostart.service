@@ -1,0 +1,13 @@
+[Unit]
+Description=Open TV Lite when the Samsung TV turns on
+After=network-online.target
+
+[Service]
+# Pon aqui la IP de tu tele
+Environment=TV_IP=192.168.1.50
+ExecStart=/usr/bin/python3 -I %h/.local/share/tvlite-autostart/tvlite-autostart.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target

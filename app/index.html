@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>TV Lite</title>
+<meta name="viewport" content="width=1920, height=1080">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <section id="home" class="screen">
+    <div class="top"><div id="clock">--:--</div><div id="date"></div></div>
+    <div id="stat"></div>
+    <div id="row">
+      <div id="sec0"><div class="hlabel">Favoritas</div><div class="hwrap"><div class="strip" id="strip0"></div></div></div>
+      <div id="sec1"><div class="hlabel">Todas las apps</div><div class="hwrap"><div class="strip" id="strip1"></div></div></div>
+    </div>
+    <div class="hint">&#9664; &#9654; &#9650; &#9660; mover &nbsp;&middot;&nbsp; OK abrir</div>
+  </section>
+
+  <section id="config" class="screen hidden">
+    <h1>Configurar</h1>
+    <div id="cfgwrap"><div id="cfglist"></div></div>
+    <div class="hint">&#9650; &#9660; mover &nbsp;&middot;&nbsp; &#9664; &#9654; columna &nbsp;&middot;&nbsp; OK cambiar / editar &nbsp;&middot;&nbsp; VOLVER salir</div>
+  </section>
+
+  <section id="iptv" class="screen hidden">
+    <div class="ihead"><h1>IPTV</h1><span id="istatus"></span></div>
+    <div class="icols"><div id="glist" class="vlist g"></div><div id="clist" class="vlist c"></div></div>
+    <div class="hint">OK reproducir &nbsp;&middot;&nbsp; OK largo / Amarillo favorito &nbsp;&middot;&nbsp; Azul recargar &nbsp;&middot;&nbsp; CH+/CH- p&aacute;gina &nbsp;&middot;&nbsp; VOLVER inicio</div>
+  </section>
+
+  <section id="player" class="hidden">
+    <object id="av" type="application/avplayer"></object>
+    <video id="pv"></video>
+    <div id="perr" class="hidden"></div>
+    <div id="spin" class="hidden">Cargando&hellip;</div>
+    <div id="banner" class="hidden">
+      <div class="b1"><span id="bnum"></span><span id="bname"></span><span id="bfav"></span></div>
+      <div class="b2" id="bnow"></div>
+      <div class="bar"><i id="bbar"></i></div>
+      <div class="b3" id="bnext"></div>
+    </div>
+  </section>
+
+  <div id="toast" class="hidden"></div>
+</div>
+<script src="$WEBAPIS/webapis/webapis.js"></script>
+<script src="stubs.js"></script>
+<script src="core.js"></script>
+<script src="epg.js"></script>
+<script src="home.js"></script>
+<script src="iptv.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

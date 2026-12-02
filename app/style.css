@@ -1,0 +1,75 @@
+html,body{margin:0;padding:0;background:#0b0d12;color:#e8eaf0;overflow:hidden;font-family:"SamsungOne","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+html.playing,html.playing body{background:transparent}
+#app{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0}
+.hidden{display:none !important}
+.screen{position:absolute;left:0;top:0;width:1920px;height:1080px}
+h1{margin:0;font-size:56px;font-weight:600}
+.hint{position:absolute;left:96px;bottom:44px;font-size:26px;color:#7f8696}
+
+/* Home */
+#home{background:#0b0d12 radial-gradient(ellipse at 18% 0%,#1d2744 0%,rgba(29,39,68,0) 62%),linear-gradient(180deg,#0e1119 0%,#080a0f 100%)}
+.top{position:absolute;left:96px;top:56px}
+#clock{font-size:128px;font-weight:200;line-height:1.05;letter-spacing:-2px}
+#date{font-size:34px;color:#9aa1b2;margin-top:4px}
+#stat{position:absolute;right:96px;top:84px;font-size:28px;color:#7f8696}
+#row{position:absolute;left:0;top:310px;width:1920px}
+.hlabel{margin-left:96px;height:40px;line-height:40px;font-size:30px;font-weight:600;color:#c4c9d6}
+.hwrap{position:relative;width:1920px;height:280px;overflow:hidden}
+.strip{position:absolute;left:96px;top:36px;white-space:nowrap;transition:transform .15s;-webkit-transition:-webkit-transform .15s}
+.tile{display:inline-block;vertical-align:top;position:relative;width:260px;height:200px;margin-right:28px;opacity:.7;-webkit-transform-origin:130px 75px;transform-origin:130px 75px;transition:transform .15s,opacity .15s}
+.tile .card{position:absolute;left:0;top:0;width:260px;height:150px;border-radius:20px;overflow:hidden}
+.tile .ring{position:absolute;left:0;top:0;width:260px;height:150px;border-radius:20px;box-shadow:0 0 0 4px #fff,0 14px 40px 6px rgba(120,170,255,.5);opacity:0;transition:opacity .15s}
+.tile .logo{position:absolute;left:74px;top:19px;width:112px;height:112px;border-radius:24px}
+.tile .glyph{position:absolute;left:98px;top:43px}
+.tile .ini{position:absolute;left:82px;top:27px;width:96px;height:96px;line-height:96px;border-radius:48px;background:rgba(255,255,255,.14);text-align:center;font-size:38px;font-weight:700;color:#fff}
+.tile .ini.off{display:none}
+.tile .nm{position:absolute;left:0;top:164px;width:260px;text-align:center;font-size:28px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .15s}
+.tile.focus{opacity:1;-webkit-transform:translateY(-6px) scale(1.08);transform:translateY(-6px) scale(1.08)}
+.tile.focus .ring,.tile.focus .nm{opacity:1}
+
+/* Config */
+#config h1{position:absolute;left:96px;top:50px}
+#cfgwrap{position:absolute;left:96px;top:140px;width:1500px;height:800px;overflow:hidden}
+#cfglist{position:relative}
+.crow{height:60px;line-height:60px;font-size:30px;white-space:nowrap}
+.crow .t{display:inline-block;width:520px;overflow:hidden;vertical-align:top;padding-left:16px}
+.cell{display:inline-block;vertical-align:top;height:48px;line-height:48px;margin:6px 10px 0 0;padding:0 22px;min-width:96px;text-align:center;border:3px solid transparent;border-radius:10px;background:#1a1e29;box-sizing:border-box;height:48px}
+.cell.focus{border-color:#fff;background:#2a3350}
+.cell.on{color:#6ee7a0}.cell.off{color:#f08a8a}
+.crow input{width:900px;height:42px;font-size:26px;background:#10131a;color:#e8eaf0;border:0;padding:0 10px;vertical-align:top;margin-top:8px}
+.crow .iw{display:inline-block;border:3px solid transparent;border-radius:10px;margin-top:0;height:60px;line-height:0}
+.crow .iw.focus{border-color:#fff}
+.crow .iw input{margin-top:4px;margin-left:0}
+.sec{font-size:26px;color:#7f8696;padding-left:16px;height:60px;line-height:60px}
+
+/* IPTV */
+.ihead{position:absolute;left:96px;top:44px;right:96px}
+.ihead h1{display:inline-block}
+#istatus{margin-left:36px;font-size:26px;color:#9aa1b2}
+.icols{position:absolute;left:96px;top:140px}
+.vlist{position:absolute;top:0}
+.vlist.g{left:0;width:520px}
+.vlist.c{left:560px;width:1130px}
+.row{height:64px;line-height:64px;font-size:30px;padding:0 20px;border-left:6px solid transparent;white-space:nowrap;overflow:hidden;box-sizing:border-box}
+.row .a{display:inline-block;max-width:680px;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+.row .b{float:right;color:#8a91a3;font-size:24px}
+.c .row .a{max-width:560px}
+.c .row .b{max-width:440px;overflow:hidden;text-overflow:ellipsis}
+.row.sel{background:#161a24;border-left-color:#3a4260}
+.row.focus{background:#2a3350;border-left-color:#fff}
+.row.fav .a:before{content:"\2605 ";color:#f5c542}
+
+/* Player */
+#player{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#av{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#pv{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#000}
+#banner{position:absolute;left:80px;right:80px;bottom:70px;background:rgba(10,12,18,.88);padding:22px 32px;border-radius:14px}
+.b1{font-size:42px;font-weight:600}
+.b1 span{margin-right:22px}
+#bnum{color:#9aa1b2}#bfav{color:#f5c542}
+.b2{font-size:30px;margin-top:8px;min-height:36px}
+.b3{font-size:26px;color:#9aa1b2;min-height:32px}
+.bar{height:6px;background:#2a3040;margin:10px 0}
+.bar i{display:block;height:6px;width:0;background:#6aa0ff}
+#perr,#spin{position:absolute;left:0;right:0;top:440px;text-align:center;font-size:40px;background:rgba(10,12,18,.8);padding:24px}
+#toast{position:absolute;left:50%;top:60px;margin-left:-400px;width:800px;text-align:center;padding:16px;font-size:30px;background:#2a3350;border-radius:12px}
