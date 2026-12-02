@@ -1,0 +1,56 @@
+.gitignore
+  h_92e7844c08b2de 1-10
+LICENSE
+  h_92e7844c08b2de 1-22
+README.md
+  h_92e7844c08b2de 1-70
+app/config.xml
+  h_92e7844c08b2de 1-20
+app/core.js
+  h_92e7844c08b2de 1-203
+app/epg.js
+  h_92e7844c08b2de 1-251
+app/home.js
+  h_92e7844c08b2de 1-318
+app/index.html
+  h_92e7844c08b2de 1-56
+app/iptv.js
+  h_92e7844c08b2de 1-332
+app/main.js
+  h_92e7844c08b2de 1-92
+app/stubs.js
+  h_92e7844c08b2de 1-29
+app/style.css
+  h_92e7844c08b2de 1-75
+autostart/tvlite-autostart.py
+  h_92e7844c08b2de 1-97
+autostart/tvlite-autostart.service
+  h_92e7844c08b2de 1-13
+build.py
+  h_92e7844c08b2de 1-131
+test/headless.py
+  h_92e7844c08b2de 1-150
+test/inflate.js
+  h_92e7844c08b2de 1-22
+third_party/free-my-tv/LICENSE
+  h_92e7844c08b2de 1-21
+third_party/free-my-tv/sdb_install.py
+  h_92e7844c08b2de 1-228
+tools/install.py
+  h_92e7844c08b2de 1-29
+tools/make-cert.sh
+  h_92e7844c08b2de 1-11
+tools/remote.py
+  h_92e7844c08b2de 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c0a5a1663125c5c79e21c8f95d565f4295505fb8",
+  "prompts": {},
+  "humans": {
+    "h_92e7844c08b2de": {
+      "author": "edunavajas <45195340+edunavajas@users.noreply.github.com>"
+    }
+  }
+}
