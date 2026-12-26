@@ -181,6 +181,7 @@
 
   /* bytes de XML (Uint8Array) -> data, por porciones. */
   function parseXml(u8, wanted, cb) {
+    var my = token;
     var dec = null, carry = "", p = 0, CH = 262144, now = Date.now(), out = {}, count = 0;
     try { dec = typeof TextDecoder !== "undefined" ? new TextDecoder("utf-8") : null; } catch (e) { dec = null; }
     function text(sub, more) {
@@ -200,6 +201,8 @@
     }
     (function tick() {
       var more = p + CH < u8.length, pos = 0, a, b;
+      /* Una recarga o un vaciado entre fragmentos invalida la lectura, no solo el aviso. */
+      if (my !== token) { return; }
       try {
         carry += text(u8.subarray(p, Math.min(p + CH, u8.length)), more);
         while (true) {
@@ -229,6 +232,7 @@
       var u8 = new Uint8Array(buf);
       if (u8.length > 2 && u8[0] === 0x1f && u8[1] === 0x8b) {
         gunzip(u8, function (err, raw) {
+          if (my !== token) { return; }
           if (err) { done("gzip: " + err); return; }
           parseXml(raw, wanted, done);
         });

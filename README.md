@@ -59,7 +59,9 @@ Si la tele lleva un rato apagada puede tardar alrededor de un minuto, porque pri
 
 ## Pruebas
 
-`node test/inflate.js` y `python3 test/headless.py` (necesita Playwright y Chrome).
+`node test/inflate.js` comprueba la descompresión. `node test/epg-race.js` comprueba que una lectura antigua de la guía no sobrescriba una recarga o un vaciado. Ambas pruebas usan datos inventados y funcionan sin red.
+
+`python3 test/headless.py` prueba la interfaz con Playwright y Chrome.
 
 ## Créditos
 
